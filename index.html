@@ -11,7 +11,7 @@
 <header>
   <a class="logo" href="#top">Maren &amp; Vale</a>
   <nav><a href="#shop" data-go="Women">Women</a><a href="#shop" data-go="Men">Men</a><a href="#shop" data-go="Accessories">Accessories</a><a href="#about">About</a></nav>
-  <button id="open-bag" class="link">Bag (<span id="count">0</span>)</button>
+  <button id="open-bag" class="link">Cart (<span id="count">0</span>)</button>
 </header>
 <main id="top">
   <section class="hero">
@@ -47,12 +47,12 @@
 
 <dialog id="product"></dialog>
 <dialog id="bag" class="drawer">
-  <div class="row"><h2>Your bag</h2><button class="link" data-close>Close</button></div>
+  <div class="row"><h2>Your cart</h2><button class="link" data-close>Close</button></div>
   <ul id="bag-items"></ul>
   <p class="row total"><span>Subtotal</span><strong id="subtotal"></strong></p>
-  <button class="btn" id="checkout">Checkout</button>
-  <p id="checkout-msg" role="status"></p>
+  <a class="btn" id="checkout" href="checkout.html">Checkout</a>
 </dialog>
+<script src="store.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

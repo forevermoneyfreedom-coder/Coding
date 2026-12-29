@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout — Maren &amp; Vale</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<p class="announce">Demo store — no real orders are taken</p>
+<header>
+  <a class="logo" href="index.html">Maren &amp; Vale</a>
+  <a class="link" href="index.html">Continue shopping</a>
+</header>
+<main class="checkout">
+  <p id="empty" hidden>Your cart is empty. <a href="index.html"><u>Browse the collection</u></a>.</p>
+  <form id="order">
+    <h2>Contact</h2>
+    <label>Full name<input name="name" autocomplete="name" required></label>
+    <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" required pattern="\+?[0-9 ]{7,15}" title="7 to 15 digits"></label>
+    <h2>Delivery</h2>
+    <label>Address<input name="address" autocomplete="street-address" required></label>
+    <label>City or town<input name="city" autocomplete="address-level2" required></label>
+    <label>Notes (optional)<textarea name="notes" rows="2"></textarea></label>
+    <fieldset>
+      <legend>Payment</legend>
+      <label><input type="radio" name="pay" value="Cash on delivery" checked> Cash on delivery</label>
+      <label><input type="radio" name="pay" value="Mobile money"> Mobile money</label>
+      <label><input type="radio" name="pay" value="Card"> Card</label>
+      <p class="muted">No payment is taken in this demo.</p>
+    </fieldset>
+    <button class="btn">Place order</button>
+  </form>
+  <aside id="summary">
+    <h2>Order summary</h2>
+    <ul id="lines"></ul>
+    <p class="row"><span>Subtotal</span><span id="sub"></span></p>
+    <p class="row"><span>Delivery</span><span id="ship"></span></p>
+    <p class="row total"><strong>Total</strong><strong id="total"></strong></p>
+  </aside>
+  <section id="done" hidden tabindex="-1">
+    <h2>Demo order complete</h2>
+    <p id="done-text"></p>
+    <a class="btn" href="index.html">Back to the shop</a>
+  </section>
+</main>
+<script src="store.js"></script>
+<script src="checkout.js"></script>
+</body>
+</html>

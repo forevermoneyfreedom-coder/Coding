@@ -50,3 +50,15 @@ dialog::backdrop{background:#0007}
 .total{margin-top:1rem}
 .drawer .btn{width:100%}
 @media(max-width:700px){.hero,.detail{grid-template-columns:1fr}nav{order:3;width:100%;justify-content:space-between;gap:.5rem}}
+[hidden]{display:none!important}
+#checkout{text-align:center}
+.checkout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:3rem;max-width:1000px;margin:auto;padding:2.5rem 5vw;align-items:start}
+.checkout h2{margin:1rem 0 .6rem}
+.checkout label{display:block;margin-bottom:.8rem}
+.checkout input:not([type=radio]),.checkout textarea{display:block;width:100%;font:inherit;color:inherit;background:#fff;border:1px solid var(--line);padding:.65rem}
+fieldset{border:1px solid var(--line);padding:1rem;margin-top:1rem}
+#summary{background:#efe8dd;padding:1.5rem}
+#lines li{padding:.6rem 0;border-bottom:1px solid var(--line)}
+#summary .row{margin-top:.5rem}
+#empty,#done{grid-column:1/-1;text-align:center}
+@media(max-width:700px){.checkout{grid-template-columns:1fr;gap:1rem}#summary{order:-1}}
