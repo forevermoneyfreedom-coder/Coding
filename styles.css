@@ -129,3 +129,4 @@ select{padding:.4rem .8rem}
 @media(max-width:700px){.tiles{grid-template-columns:minmax(0,1fr)}.panel{min-height:500px}.tiles a{height:360px}.logo img{height:56px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:700px){.panel .pose{min-height:280px}.card-over{padding:1.2rem 1.3rem}}
+.foot-brand{text-align:center}.foot-brand img{display:block;height:130px;width:auto;margin:0 auto .8rem}
