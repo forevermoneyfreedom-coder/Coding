@@ -1,14 +1,20 @@
 let filter = 'All';
 let bag = load();
+let query = '';
+let maxPrice = 0;
 
 const card = (p) => `<li><button class="card" data-id="${p.id}"><span class="pic">${art(p)}</span><span class="info"><span><b>${p.name}</b><small>${money(p.price)}</small></span><span class="pill">Add</span></span></button></li>`;
 const NEW_IN = [27, 13, 15, 33, 28, 21, 25, 14];
 
 function renderGrid() {
   const sort = $('#sort').value;
-  const list = PRODUCTS.filter((p) => filter === 'All' || p.cat === filter);
+  const list = PRODUCTS.filter((p) => (filter === 'All' || p.cat === filter)
+    && (!maxPrice || p.price < maxPrice)
+    && `${p.name} ${p.cat}`.toLowerCase().split(/\W+/).some((w) => w.startsWith(query)));
   if (sort) list.sort((a, b) => (sort === 'asc' ? a.price - b.price : b.price - a.price));
   $('#grid').innerHTML = list.map(card).join('');
+  if ($('#found')) $('#found').textContent = !list.length ? 'Nothing matches. Try another word or category.'
+    : [query && `Results for “${query}”`, maxPrice && `Under ${money(maxPrice)}`].filter(Boolean).join(' · ');
   $('#filters').innerHTML = ['All', ...Object.keys(SIZES)].map((c) => `<button data-filter="${c}" aria-pressed="${c === filter}">${c}</button>`).join('');
 }
 
@@ -68,7 +74,13 @@ document.addEventListener('click', (e) => {
     rail.scrollBy({ left: +t.dataset.scroll * rail.clientWidth * 0.8, behavior: 'smooth' });
   }
   if (t.dataset.id) openProduct(PRODUCTS.find((p) => p.id === +t.dataset.id));
-  if (t.dataset.filter || t.dataset.go) { filter = t.dataset.filter || t.dataset.go; renderGrid(); }
+  if (t.dataset.filter || t.dataset.go || t.dataset.under) {
+    filter = t.dataset.filter || t.dataset.go || 'All';
+    maxPrice = +t.dataset.under || 0;
+    query = '';
+    if ($('#search')) $('#search').value = '';
+    renderGrid();
+  }
   if ('close' in t.dataset) t.closest('dialog').close();
   if (t.dataset.remove) { bag.splice(+t.dataset.remove, 1); save(); }
   if (t.dataset.qty) {
@@ -79,6 +91,20 @@ document.addEventListener('click', (e) => {
   }
 });
 $('#sort').onchange = renderGrid;
+if ($('#search-form')) {
+  $('#search').oninput = () => {
+    query = $('#search').value.trim().toLowerCase();
+    filter = 'All';
+    maxPrice = 0;
+    renderGrid();
+  };
+  $('#search-form').onsubmit = (e) => {
+    e.preventDefault();
+    if (location.hash === '#shop') $('#shop').scrollIntoView();
+    else location.hash = 'shop';
+  };
+}
+document.querySelectorAll('[data-count]').forEach((el) => (el.textContent = PRODUCTS.filter((p) => p.cat === el.dataset.count).length));
 $('#open-bag').onclick = () => $('#bag').showModal();
 $('#signup').onsubmit = (e) => {
   e.preventDefault();

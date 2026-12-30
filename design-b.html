@@ -6,35 +6,50 @@
 <title>FJ Clothing — Everyday clothing</title>
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Manrope:wght@400;500;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Manrope:wght@400;500;700;800&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
 <link rel="stylesheet" href="design-b.css">
 </head>
 <body class="b">
-<aside class="side">
-  <a class="logo" href="#top"><img src="logo-white.png" alt="FJ Clothing"></a>
-  <nav><a href="#shop" data-go="Women">Women</a><a href="#shop" data-go="Men">Men</a><a href="#shop" data-go="Kids">Kids</a><a href="#shop" data-go="Footwear">Footwear</a><a href="#shop" data-go="Accessories">Accessories</a><a href="#about">About</a></nav>
+<p class="topline">Cash on delivery · M-Pesa · Order on WhatsApp</p>
+<header>
+  <a class="logo" href="#top"><img src="logo.png" alt="FJ Clothing"></a>
+  <form id="search-form" role="search"><input id="search" type="search" placeholder="Search dresses, hoodies, sneakers…" aria-label="Search the shop"><button class="btn">Search</button></form>
   <button id="open-bag" class="link">Cart (<span id="count">0</span>)</button>
-  <p class="side-note">Cash on delivery · M-Pesa<br>Order on WhatsApp</p>
-</aside>
+</header>
 <main id="top">
-  <section class="bento">
-    <div class="tile big"><span data-art="14"></span><div class="over"><p class="eyebrow">The new season</p><h1>Wear your confidence.</h1><a class="btn" href="#shop">Shop now</a></div></div>
-    <a class="tile" href="#shop" data-go="Women"><span data-art="21"></span><b>Women</b></a>
-    <a class="tile" href="#shop" data-go="Men"><span data-art="13"></span><b>Men</b></a>
-    <a class="tile" href="#shop" data-go="Footwear"><span data-art="25"></span><b>Footwear</b></a>
-    <a class="tile" href="#shop" data-go="Kids"><span data-art="41"></span><b>Kids</b></a>
+  <section class="front">
+    <aside class="cats"><h2>Categories</h2><nav><a href="#shop" data-go="Women">Women <small data-count="Women"></small></a><a href="#shop" data-go="Men">Men <small data-count="Men"></small></a><a href="#shop" data-go="Kids">Kids <small data-count="Kids"></small></a><a href="#shop" data-go="Footwear">Footwear <small data-count="Footwear"></small></a><a href="#shop" data-go="Accessories">Accessories <small data-count="Accessories"></small></a><a href="#about">Our story</a></nav></aside>
+    <div class="feature">
+      <div class="feature-copy">
+        <p class="eyebrow">The boutique edit</p>
+        <h1>Wear your <em>confidence.</em></h1>
+        <p>Soft layers and clean cuts for him, her and the kids.</p>
+        <a class="btn" href="#shop">Shop now</a>
+      </div>
+      <div class="feature-photo" data-art="15"></div>
+    </div>
+    <div class="offers">
+      <a class="offer dark" href="#shop" data-under="2000"><span><small>Easy on the pocket</small><b>Under<br>KSh&nbsp;2,000</b><i>See the picks →</i></span><span class="offer-photo" data-art="26"></span></a>
+      <a class="offer" href="#shop"><span><small>Delivery offer</small><b>Free over<br>KSh&nbsp;10,000</b><i>Start shopping →</i></span><span class="offer-photo" data-art="27"></span></a>
+    </div>
+  </section>
+  <section class="picks">
+    <h2>Boutique picks</h2>
+    <ul id="rail" class="pick-row"></ul>
   </section>
   <section id="shop">
     <div class="shop-head">
-      <h2>Shop</h2>
+      <h2>Shop everything</h2>
       <div class="filters" id="filters"></div>
       <label>Sort <select id="sort"><option value="">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label>
     </div>
+    <p id="found" class="muted" role="status"></p>
     <ul class="grid" id="grid"></ul>
   </section>
   <section id="about" class="about">
-    <h2>About FJ Clothing</h2>
+    <p class="eyebrow">Our story</p>
+    <h2>FJ Clothing</h2>
     <p>Replace this with your brand's story: who you are, what you make and why.</p>
     <p class="muted">Delivery KSh 300, free on orders from KSh 10,000.</p>
   </section>
