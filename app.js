@@ -2,7 +2,7 @@ let filter = 'All';
 let bag = load();
 
 const card = (p) => `<li><button class="card" data-id="${p.id}"><span class="pic">${art(p)}</span><span class="info"><span><b>${p.name}</b><small>${money(p.price)}</small></span><span class="pill">Add</span></span></button></li>`;
-const NEW_IN = [9, 11, 10, 1, 4, 12, 7, 5];
+const NEW_IN = [13, 15, 14, 21, 23, 19, 16, 24];
 
 function renderGrid() {
   const sort = $('#sort').value;

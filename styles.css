@@ -118,7 +118,7 @@ select{padding:.4rem .8rem}
 .foot-brand{text-align:center}.foot-brand img{display:block;height:130px;width:auto;margin:0 auto .8rem}
 .strip{margin:0;padding:.55rem 0;font-size:.75rem}
 .banner{display:grid;grid-template-columns:1fr minmax(0,1.3fr) 1fr;align-items:center;min-height:min(80vh,680px);padding:2rem 2vw;color:#fff;text-align:center;background:radial-gradient(ellipse at 50% 40%,#3d2600,#000 70%)}
-.banner h1{text-transform:uppercase;font-size:clamp(2.6rem,6vw,5.6rem)}
+.banner h1{text-transform:uppercase;font-size:clamp(2.4rem,4.4vw,4.4rem)}
 .banner .eyebrow{color:var(--gold)}
 .banner .btn{background:var(--gold);color:#000}
 .banner .btn:hover{background:#fff}
@@ -142,3 +142,11 @@ select{padding:.4rem .8rem}
 .tiles i{align-self:flex-start;font-style:normal;font-weight:700;background:#fff;color:#000;border-radius:99px;padding:.6rem 1.4rem;margin-top:1rem}
 .tiles a:hover i{background:var(--gold)}
 @media(max-width:700px){.banner{grid-template-columns:1fr 1fr;padding:2rem 1rem}.banner-copy{grid-column:1/-1;order:-1;padding-bottom:1.5rem}.look{flex-direction:row;justify-content:center}.look span{height:120px;flex:1}.tiles{grid-template-columns:minmax(0,1fr)}.tiles a,.tiles .wide{height:400px}.rail li{flex-basis:72%}}
+.pic img,.look img,#bag-items img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.card .pic:has(img){padding:0;overflow:hidden;border-radius:16px}
+.detail .pic:has(img){padding:0;overflow:hidden}
+.card .pic img{transition:transform .5s}
+.card:hover .pic img{transform:scale(1.04)}
+#bag-items img{width:64px;height:80px;flex:none;border-radius:8px}
+.look img{border-radius:18px}
+.tiles .pose img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}

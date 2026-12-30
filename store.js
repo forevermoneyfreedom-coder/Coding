@@ -1,16 +1,20 @@
-// Placeholder catalogue: edit names, prices and colours here.
+// Placeholder catalogue: edit names, prices and pictures here.
+// photos/ holds sample pictures from other brands. Replace them with FJ Clothing photos before launch.
 const PRODUCTS = [
-  { id: 1, name: 'Linen Wrap Dress', cat: 'Women', price: 4500, art: 'dress', color: '#f8b800' },
-  { id: 2, name: 'Ribbed Cotton Tee', cat: 'Women', price: 1500, art: 'tee', color: '#7d8a6a' },
-  { id: 3, name: 'Wide-Leg Trousers', cat: 'Women', price: 3500, art: 'trousers', color: '#3d4a5c' },
-  { id: 4, name: 'Merino Crew Sweater', cat: 'Men', price: 4200, art: 'sweater', color: '#5b4a3f' },
-  { id: 5, name: 'Oxford Shirt', cat: 'Men', price: 2800, art: 'shirt', color: '#8ca0b8' },
-  { id: 6, name: 'Straight Chinos', cat: 'Men', price: 3200, art: 'trousers', color: '#a99674' },
+  { id: 13, name: 'White Print-Trim Hoodie', cat: 'Men', price: 3800, img: 'photos/white-print-hoodie.jpg' },
+  { id: 14, name: 'Black Print-Trim Hoodie', cat: 'Men', price: 3800, img: 'photos/black-print-hoodie.jpg' },
+  { id: 15, name: 'Pink Drape Midi Dress', cat: 'Women', price: 5200, img: 'photos/pink-drape-dress.jpg' },
+  { id: 16, name: 'Black Long-Sleeve Dress', cat: 'Women', price: 4500, img: 'photos/black-long-sleeve-dress.jpg' },
+  { id: 17, name: 'Black V-Neck Dress', cat: 'Women', price: 4200, img: 'photos/black-v-neck-dress.jpg' },
+  { id: 18, name: 'Ivory Cami & Shorts Set', cat: 'Women', price: 2500, img: 'photos/ivory-cami-set.jpg' },
+  { id: 19, name: 'Red Plaid Pyjama Set', cat: 'Women', price: 3200, img: 'photos/red-plaid-pyjamas.jpg' },
+  { id: 20, name: 'Grey Satin Cami Set', cat: 'Women', price: 2800, img: 'photos/grey-satin-set.jpg' },
+  { id: 21, name: 'Plum Satin Slip Dress', cat: 'Women', price: 2600, img: 'photos/plum-slip-dress.jpg' },
+  { id: 22, name: 'Blazer & Straight Jeans', cat: 'Women', price: 6500, img: 'photos/blazer-and-jeans.jpg' },
+  { id: 23, name: 'Washed Relaxed Jeans', cat: 'Men', price: 3400, img: 'photos/relaxed-jeans.jpg' },
+  { id: 24, name: 'Charcoal Straight Trousers', cat: 'Men', price: 3200, img: 'photos/dark-trousers.jpg' },
   { id: 7, name: 'Canvas Tote', cat: 'Accessories', price: 1800, art: 'tote', color: '#c2a878' },
   { id: 8, name: 'Wool Beanie', cat: 'Accessories', price: 900, art: 'beanie', color: '#8e3b46' },
-  { id: 9, name: 'Denim Jacket', cat: 'Men', price: 5500, art: 'jacket', color: '#4a6c94' },
-  { id: 10, name: 'Pleated Midi Skirt', cat: 'Women', price: 2500, art: 'skirt', color: '#b4687a' },
-  { id: 11, name: 'Pullover Hoodie', cat: 'Men', price: 3000, art: 'hoodie', color: '#4c5246' },
   { id: 12, name: 'Cotton Cap', cat: 'Accessories', price: 800, art: 'cap', color: '#1c1c1c' },
 ];
 
@@ -61,7 +65,7 @@ const SHAPES = {
 const SIZES = { Women: ['XS', 'S', 'M', 'L', 'XL'], Men: ['S', 'M', 'L', 'XL', 'XXL'], Accessories: ['One size'] };
 const $ = (s) => document.querySelector(s);
 const money = (n) => `KSh ${n.toLocaleString('en-KE')}`;
-const art = (p) => `<svg viewBox="0 0 100 128" role="img" aria-label="${p.name}">${SHAPES[p.art](`fill="${p.color}"`)}</svg>`;
+const art = (p) => p.img ? `<img src="${p.img}" alt="${p.name}" loading="lazy">` : `<svg viewBox="0 0 100 128" role="img" aria-label="${p.name}">${SHAPES[p.art](`fill="${p.color}"`)}</svg>`;
 
 function load() {
   try {
