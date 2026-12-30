@@ -4,6 +4,6 @@ A static clothing storefront: HTML, CSS and JavaScript, no build step.
 
 Open `index.html` in a browser. Products are listed at the top of `store.js`.
 
-The checkout is a demo: orders are not sent or charged.
+Checkout opens a WhatsApp message with the order. Set `WHATSAPP_NUMBER` at the top of `checkout.js`. No payment is taken on the site.
 
-Not yet connected: payments, order delivery to the shop, email sign-up, product photos.
+Not yet connected: payments, email sign-up, product photos.

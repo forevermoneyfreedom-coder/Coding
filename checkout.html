@@ -31,9 +31,9 @@
       <label><input type="radio" name="pay" value="Cash on delivery" checked> Cash on delivery</label>
       <label><input type="radio" name="pay" value="Mobile money"> Mobile money</label>
       <label><input type="radio" name="pay" value="Card"> Card</label>
-      <p class="muted">No payment is taken in this demo.</p>
+      <p class="muted">No payment is taken on this site. We confirm payment with you on WhatsApp.</p>
     </fieldset>
-    <button class="btn">Place order</button>
+    <button class="btn">Order on WhatsApp</button>
   </form>
   <aside id="summary">
     <h2>Order summary</h2>
@@ -43,9 +43,12 @@
     <p class="row total"><strong>Total</strong><strong id="total"></strong></p>
   </aside>
   <section id="done" hidden tabindex="-1">
-    <h2>Demo order complete</h2>
+    <h2>One more step</h2>
     <p id="done-text"></p>
-    <a class="btn" href="index.html">Back to the shop</a>
+    <a class="btn" id="wa" target="_blank" rel="noopener">Open WhatsApp</a>
+    <pre id="message"></pre>
+    <p><button class="link" id="sent" type="button"><u>I've sent it, empty my cart</u></button></p>
+    <p><a href="index.html"><u>Back to the shop</u></a></p>
   </section>
 </main>
 <script src="store.js"></script>
