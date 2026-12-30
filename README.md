@@ -1,4 +1,4 @@
-# Maren & Vale (placeholder brand)
+# FJ Clothing
 
 A static clothing storefront: HTML, CSS and JavaScript, no build step.
 

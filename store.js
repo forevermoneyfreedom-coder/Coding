@@ -1,6 +1,6 @@
 // Placeholder catalogue: edit names, prices and colours here.
 const PRODUCTS = [
-  { id: 1, name: 'Linen Wrap Dress', cat: 'Women', price: 98, art: 'dress', color: '#a4502f' },
+  { id: 1, name: 'Linen Wrap Dress', cat: 'Women', price: 98, art: 'dress', color: '#f2a900' },
   { id: 2, name: 'Ribbed Cotton Tee', cat: 'Women', price: 34, art: 'tee', color: '#7d8a6a' },
   { id: 3, name: 'Wide-Leg Trousers', cat: 'Women', price: 86, art: 'trousers', color: '#3d4a5c' },
   { id: 4, name: 'Merino Crew Sweater', cat: 'Men', price: 110, art: 'sweater', color: '#5b4a3f' },
