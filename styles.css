@@ -1,8 +1,8 @@
 :root{--bg:#fff;--ink:#111;--muted:#666;--line:#e8e2d5;--accent:#8a5a00;--gold:#f2a900}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
-h1,h2,h3,.logo,.tiles b{font-family:Marcellus,Georgia,serif;font-weight:400}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif}
+h1,h2,h3,.logo,.tiles b{font-family:Manrope,system-ui,sans-serif;font-weight:400}
 h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;margin:.4rem 0 1rem}
 a{color:inherit;text-decoration:none}
 ul{list-style:none}
@@ -88,3 +88,44 @@ h1{font-size:clamp(2rem,3.6vw,3.2rem)}
 footer{margin:12px;border-radius:14px}
 @media(max-width:700px){.hero,.detail,.tiles,.perks{grid-template-columns:minmax(0,1fr)}.panel{min-height:480px}nav{order:3;width:100%;justify-content:space-between;gap:.5rem}}
 #message{white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;font:inherit;font-size:.9rem;background:#f6f4ef;border-radius:8px;padding:1rem;margin:1.5rem auto;max-width:30rem}
+
+/* Modern layer */
+h1,h2,h3,.tiles b{font-weight:800;letter-spacing:-.035em}
+h1{font-size:clamp(2.6rem,5.2vw,4.8rem);line-height:.98}
+header{border-bottom:1px solid var(--line);background:#ffffffd9;backdrop-filter:blur(14px)}
+.logo img{height:64px}
+nav a{font-weight:500;background:linear-gradient(var(--gold),var(--gold)) left bottom/0 2px no-repeat;transition:background-size .25s}
+nav a:hover{color:inherit;background-size:100% 2px}
+#open-bag{background:#111;color:#fff;border-radius:99px;padding:.5rem 1.2rem;font-weight:700}
+#open-bag:hover{background:var(--gold);color:#111}
+.btn{border-radius:99px;font-weight:700;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.panel{min-height:min(78vh,720px);border-radius:28px}
+.panel.dark{background:radial-gradient(circle at 50% 28%,#3a2f14,#0b0b0b 62%)}
+.panel.sand{background:radial-gradient(circle at 50% 28%,#fbf4e2,#e4d3ae)}
+.panel .pose svg,.tiles svg{filter:drop-shadow(0 18px 18px #0005);transition:transform .5s}
+.panel:hover .pose svg,.tiles a:hover svg{transform:translateY(-8px) scale(1.03)}
+.card-over{background:#ffffffe6;backdrop-filter:blur(12px);border-radius:20px}
+.strip{display:flex;overflow:hidden;white-space:nowrap;background:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;padding:.8rem 0;margin-top:4px}
+.strip div{flex:none;padding-right:.4em;animation:slide 28s linear infinite}
+@keyframes slide{to{transform:translateX(-100%)}}
+.shop-head h2{font-size:clamp(2rem,4vw,3rem)}
+select,.filters button{border-radius:99px;font-weight:500}
+select{padding:.4rem .8rem}
+.card{border-radius:24px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px #0000001a}
+.info{border-radius:16px}
+.pill{border-radius:99px;font-weight:700}
+.tiles{grid-template-columns:1.3fr 1fr 1fr}
+.tiles a{border-radius:28px;height:440px}
+.about{padding-block:7rem}
+.perks,footer,#summary,dialog{border-radius:24px}
+.checkout input:not([type=radio]),.checkout textarea,fieldset{border-radius:14px}
+.drawer{border-radius:24px 0 0 24px}
+@supports (animation-timeline:view()){
+  .card,.tiles a,.about>*,.perks>div{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+  @keyframes rise{from{opacity:0;translate:0 30px}}
+}
+@media(max-width:700px){.tiles{grid-template-columns:minmax(0,1fr)}.panel{min-height:500px}.tiles a{height:360px}.logo img{height:56px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:700px){.panel .pose{min-height:280px}.card-over{padding:1.2rem 1.3rem}}
