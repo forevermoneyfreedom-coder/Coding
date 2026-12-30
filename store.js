@@ -15,7 +15,21 @@ const PRODUCTS = [
   { id: 24, name: 'Charcoal Straight Trousers', cat: 'Men', price: 3200, img: 'photos/dark-trousers.jpg' },
   { id: 7, name: 'Canvas Tote', cat: 'Accessories', price: 1800, art: 'tote', color: '#c2a878' },
   { id: 8, name: 'Wool Beanie', cat: 'Accessories', price: 900, art: 'beanie', color: '#8e3b46' },
-  { id: 12, name: 'Cotton Cap', cat: 'Accessories', price: 800, art: 'cap', color: '#1c1c1c' },
+  { id: 25, name: 'White Logo Cap', cat: 'Accessories', price: 1200, img: 'photos/white-logo-cap.jpg' },
+  { id: 26, name: 'Red Logo Cap', cat: 'Accessories', price: 1200, img: 'photos/red-logo-cap.jpg' },
+  { id: 27, name: 'Navy Running Sneakers', cat: 'Footwear', price: 6500, img: 'photos/navy-runners.jpg' },
+  { id: 28, name: 'White Court Sneakers', cat: 'Footwear', price: 5800, img: 'photos/white-court-sneakers.jpg' },
+  { id: 29, name: 'Grey & Orange Trainers', cat: 'Footwear', price: 7200, img: 'photos/colour-trainers.jpg' },
+  { id: 30, name: 'White Knit Sneakers', cat: 'Footwear', price: 4800, img: 'photos/white-knit-sneakers.jpg' },
+  { id: 31, name: 'White Classic Sneakers', cat: 'Footwear', price: 5500, img: 'photos/white-classic-sneakers.jpg' },
+  { id: 32, name: 'Grey Joggers', cat: 'Men', price: 2800, img: 'photos/grey-joggers.jpg' },
+  { id: 33, name: 'Black Sweat Shorts', cat: 'Men', price: 2200, img: 'photos/black-sweat-shorts.jpg' },
+  { id: 34, name: 'Grey Logo Hoodie', cat: 'Men', price: 3600, img: 'photos/grey-logo-hoodie.jpg' },
+  { id: 35, name: 'Green Graphic Tee', cat: 'Men', price: 1600, img: 'photos/green-graphic-tee.jpg' },
+  { id: 36, name: 'Camo Running Shorts', cat: 'Men', price: 1800, img: 'photos/camo-running-shorts.jpg' },
+  { id: 37, name: 'Camo Running Vest', cat: 'Men', price: 1500, img: 'photos/camo-running-vest.jpg' },
+  { id: 38, name: 'Camo Running Tee', cat: 'Men', price: 1700, img: 'photos/camo-running-tee.jpg' },
+  { id: 39, name: 'Blue Running Shorts', cat: 'Men', price: 1900, img: 'photos/blue-running-shorts.jpg' },
 ];
 
 // Mockup drawings. B = fabric, D = shadow, L = highlight, S = seam or stitching.
@@ -62,7 +76,7 @@ const SHAPES = {
     <circle cx="53" cy="38" r="3" ${B}/><path ${S} d="M53 40q-16 8-18 34M53 40q14 8 18 35M19 77q34-8 65 2M40 56h2M62 57h2"/>`,
 };
 
-const SIZES = { Women: ['XS', 'S', 'M', 'L', 'XL'], Men: ['S', 'M', 'L', 'XL', 'XXL'], Accessories: ['One size'] };
+const SIZES = { Women: ['XS', 'S', 'M', 'L', 'XL'], Men: ['S', 'M', 'L', 'XL', 'XXL'], Footwear: ['39', '40', '41', '42', '43', '44', '45'], Accessories: ['One size'] };
 const $ = (s) => document.querySelector(s);
 const money = (n) => `KSh ${n.toLocaleString('en-KE')}`;
 const art = (p) => p.img ? `<img src="${p.img}" alt="${p.name}" loading="lazy">` : `<svg viewBox="0 0 100 128" role="img" aria-label="${p.name}">${SHAPES[p.art](`fill="${p.color}"`)}</svg>`;
