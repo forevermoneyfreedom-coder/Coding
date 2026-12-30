@@ -63,7 +63,10 @@ function renderBag() {
 document.addEventListener('click', (e) => {
   const t = e.target.closest('button, a');
   if (!t) return;
-  if (t.dataset.scroll) $('#rail').scrollBy({ left: +t.dataset.scroll * $('#rail').clientWidth * 0.8, behavior: 'smooth' });
+  if (t.dataset.scroll) {
+    const rail = $(t.dataset.rail ? `#rail-${t.dataset.rail}` : '#rail');
+    rail.scrollBy({ left: +t.dataset.scroll * rail.clientWidth * 0.8, behavior: 'smooth' });
+  }
   if (t.dataset.id) openProduct(PRODUCTS.find((p) => p.id === +t.dataset.id));
   if (t.dataset.filter || t.dataset.go) { filter = t.dataset.filter || t.dataset.go; renderGrid(); }
   if ('close' in t.dataset) t.closest('dialog').close();
@@ -83,6 +86,7 @@ $('#signup').onsubmit = (e) => {
 };
 document.querySelectorAll('[data-art]').forEach((el) => (el.innerHTML = art(product(+el.dataset.art))));
 $('#rail').innerHTML = NEW_IN.map((id) => card(product(id))).join('');
+['Shoes', 'Kids'].forEach((c) => ($(`#rail-${c}`).innerHTML = PRODUCTS.filter((p) => p.cat === c).map(card).join('')));
 renderGrid();
 renderBag();
 addEventListener('pageshow', () => { bag = load(); renderBag(); });
