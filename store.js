@@ -1,17 +1,17 @@
 // Placeholder catalogue: edit names, prices and colours here.
 const PRODUCTS = [
-  { id: 1, name: 'Linen Wrap Dress', cat: 'Women', price: 98, art: 'dress', color: '#f8b800' },
-  { id: 2, name: 'Ribbed Cotton Tee', cat: 'Women', price: 34, art: 'tee', color: '#7d8a6a' },
-  { id: 3, name: 'Wide-Leg Trousers', cat: 'Women', price: 86, art: 'trousers', color: '#3d4a5c' },
-  { id: 4, name: 'Merino Crew Sweater', cat: 'Men', price: 110, art: 'sweater', color: '#5b4a3f' },
-  { id: 5, name: 'Oxford Shirt', cat: 'Men', price: 72, art: 'shirt', color: '#8ca0b8' },
-  { id: 6, name: 'Straight Chinos', cat: 'Men', price: 78, art: 'trousers', color: '#a99674' },
-  { id: 7, name: 'Canvas Tote', cat: 'Accessories', price: 42, art: 'tote', color: '#c2a878' },
-  { id: 8, name: 'Wool Beanie', cat: 'Accessories', price: 28, art: 'beanie', color: '#8e3b46' },
-  { id: 9, name: 'Denim Jacket', cat: 'Men', price: 118, art: 'jacket', color: '#4a6c94' },
-  { id: 10, name: 'Pleated Midi Skirt', cat: 'Women', price: 64, art: 'skirt', color: '#b4687a' },
-  { id: 11, name: 'Pullover Hoodie', cat: 'Men', price: 68, art: 'hoodie', color: '#4c5246' },
-  { id: 12, name: 'Cotton Cap', cat: 'Accessories', price: 24, art: 'cap', color: '#1c1c1c' },
+  { id: 1, name: 'Linen Wrap Dress', cat: 'Women', price: 4500, art: 'dress', color: '#f8b800' },
+  { id: 2, name: 'Ribbed Cotton Tee', cat: 'Women', price: 1500, art: 'tee', color: '#7d8a6a' },
+  { id: 3, name: 'Wide-Leg Trousers', cat: 'Women', price: 3500, art: 'trousers', color: '#3d4a5c' },
+  { id: 4, name: 'Merino Crew Sweater', cat: 'Men', price: 4200, art: 'sweater', color: '#5b4a3f' },
+  { id: 5, name: 'Oxford Shirt', cat: 'Men', price: 2800, art: 'shirt', color: '#8ca0b8' },
+  { id: 6, name: 'Straight Chinos', cat: 'Men', price: 3200, art: 'trousers', color: '#a99674' },
+  { id: 7, name: 'Canvas Tote', cat: 'Accessories', price: 1800, art: 'tote', color: '#c2a878' },
+  { id: 8, name: 'Wool Beanie', cat: 'Accessories', price: 900, art: 'beanie', color: '#8e3b46' },
+  { id: 9, name: 'Denim Jacket', cat: 'Men', price: 5500, art: 'jacket', color: '#4a6c94' },
+  { id: 10, name: 'Pleated Midi Skirt', cat: 'Women', price: 2500, art: 'skirt', color: '#b4687a' },
+  { id: 11, name: 'Pullover Hoodie', cat: 'Men', price: 3000, art: 'hoodie', color: '#4c5246' },
+  { id: 12, name: 'Cotton Cap', cat: 'Accessories', price: 800, art: 'cap', color: '#1c1c1c' },
 ];
 
 // Mockup drawings. B = fabric, D = shadow, L = highlight, S = seam or stitching.
@@ -60,7 +60,7 @@ const SHAPES = {
 
 const SIZES = { Women: ['XS', 'S', 'M', 'L', 'XL'], Men: ['S', 'M', 'L', 'XL', 'XXL'], Accessories: ['One size'] };
 const $ = (s) => document.querySelector(s);
-const money = (n) => `$${n.toFixed(2)}`;
+const money = (n) => `KSh ${n.toLocaleString('en-KE')}`;
 const art = (p) => `<svg viewBox="0 0 100 128" role="img" aria-label="${p.name}">${SHAPES[p.art](`fill="${p.color}"`)}</svg>`;
 
 function load() {

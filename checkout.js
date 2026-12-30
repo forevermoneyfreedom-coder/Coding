@@ -3,8 +3,8 @@
 const WHATSAPP_NUMBER = '';
 
 // Placeholder delivery pricing: change to your real rates.
-const DELIVERY_FEE = 6;
-const FREE_DELIVERY_FROM = 150;
+const DELIVERY_FEE = 300;
+const FREE_DELIVERY_FROM = 10000;
 
 function render() {
   const cart = load();
