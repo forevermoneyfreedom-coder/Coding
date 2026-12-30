@@ -1,11 +1,14 @@
 let filter = 'All';
 let bag = load();
 
+const card = (p) => `<li><button class="card" data-id="${p.id}"><span class="pic">${art(p)}</span><span class="info"><span><b>${p.name}</b><small>${money(p.price)}</small></span><span class="pill">Add</span></span></button></li>`;
+const NEW_IN = [9, 11, 10, 1, 4, 12, 7, 5];
+
 function renderGrid() {
   const sort = $('#sort').value;
   const list = PRODUCTS.filter((p) => filter === 'All' || p.cat === filter);
   if (sort) list.sort((a, b) => (sort === 'asc' ? a.price - b.price : b.price - a.price));
-  $('#grid').innerHTML = list.map((p) => `<li><button class="card" data-id="${p.id}"><span class="pic">${art(p)}</span><span class="info"><span><b>${p.name}</b><small>${money(p.price)}</small></span><span class="pill">Add</span></span></button></li>`).join('');
+  $('#grid').innerHTML = list.map(card).join('');
   $('#filters').innerHTML = ['All', ...Object.keys(SIZES)].map((c) => `<button data-filter="${c}" aria-pressed="${c === filter}">${c}</button>`).join('');
 }
 
@@ -60,6 +63,7 @@ function renderBag() {
 document.addEventListener('click', (e) => {
   const t = e.target.closest('button, a');
   if (!t) return;
+  if (t.dataset.scroll) $('#rail').scrollBy({ left: +t.dataset.scroll * $('#rail').clientWidth * 0.8, behavior: 'smooth' });
   if (t.dataset.id) openProduct(PRODUCTS.find((p) => p.id === +t.dataset.id));
   if (t.dataset.filter || t.dataset.go) { filter = t.dataset.filter || t.dataset.go; renderGrid(); }
   if ('close' in t.dataset) t.closest('dialog').close();
@@ -78,6 +82,7 @@ $('#signup').onsubmit = (e) => {
   $('#signup-msg').textContent = 'Sign-ups are not connected yet. Your email was not saved.';
 };
 document.querySelectorAll('[data-art]').forEach((el) => (el.innerHTML = art(product(+el.dataset.art))));
+$('#rail').innerHTML = NEW_IN.map((id) => card(product(id))).join('');
 renderGrid();
 renderBag();
 addEventListener('pageshow', () => { bag = load(); renderBag(); });
