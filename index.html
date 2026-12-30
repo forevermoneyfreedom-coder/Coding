@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FJ Clothing — Everyday clothing</title>
 <link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,25 +18,46 @@
 </header>
 <main id="top">
   <section class="hero">
-    <div>
-      <p class="eyebrow">New season</p>
-      <h1>Fewer pieces,<br>worn more often.</h1>
-      <p>Soft layers and clean cuts in natural tones.</p>
-      <a class="btn" href="#shop">Shop the collection</a>
+    <div class="panel dark">
+      <div class="pose" data-art="1"></div>
+      <div class="card-over">
+        <p class="eyebrow">New season</p>
+        <h1>Fewer pieces, worn more often.</h1>
+        <p>Soft layers and clean cuts in natural tones.</p>
+        <a class="btn" href="#shop">Shop the collection ↗</a>
+      </div>
     </div>
-    <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+    <div class="panel sand">
+      <div class="pose" data-art="4"></div>
+      <div class="card-over">
+        <p class="eyebrow">For him</p>
+        <h2>Everyday layers</h2>
+        <a class="btn" href="#shop" data-go="Men">Shop men ↗</a>
+      </div>
+    </div>
   </section>
   <section id="shop">
     <div class="shop-head">
-      <h2>The collection</h2>
+      <h2>New in this week</h2>
       <div class="filters" id="filters"></div>
       <label>Sort <select id="sort"><option value="">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label>
     </div>
     <ul class="grid" id="grid"></ul>
   </section>
+  <section class="tiles" aria-label="Categories">
+    <a href="#shop" data-go="Women"><span class="pose" data-art="1"></span><b>Women</b></a>
+    <a href="#shop" data-go="Men"><span class="pose" data-art="5"></span><b>Men</b></a>
+    <a href="#shop" data-go="Accessories"><span class="pose" data-art="7"></span><b>Accessories</b></a>
+  </section>
   <section id="about" class="about">
-    <h2>About us</h2>
+    <p class="eyebrow">Our story</p>
+    <h2>FJ Clothing</h2>
     <p>Replace this with your brand's story: who you are, what you make and why.</p>
+  </section>
+  <section class="perks">
+    <div><h3>Free delivery</h3><p>On orders from $150.</p></div>
+    <div><h3>Pay your way</h3><p>Cash on delivery, mobile money or card.</p></div>
+    <div><h3>Find your size</h3><p>Pick a size on every item before it goes in your cart.</p></div>
   </section>
 </main>
 <footer>

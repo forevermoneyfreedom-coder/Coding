@@ -5,7 +5,7 @@ function renderGrid() {
   const sort = $('#sort').value;
   const list = PRODUCTS.filter((p) => filter === 'All' || p.cat === filter);
   if (sort) list.sort((a, b) => (sort === 'asc' ? a.price - b.price : b.price - a.price));
-  $('#grid').innerHTML = list.map((p) => `<li><button class="card" data-id="${p.id}"><span class="pic">${art(p)}</span><b>${p.name}</b><small>${money(p.price)}</small></button></li>`).join('');
+  $('#grid').innerHTML = list.map((p) => `<li><button class="card" data-id="${p.id}"><span class="pic">${art(p)}</span><span class="info"><span><b>${p.name}</b><small>${money(p.price)}</small></span><span class="pill">Add</span></span></button></li>`).join('');
   $('#filters').innerHTML = ['All', ...Object.keys(SIZES)].map((c) => `<button data-filter="${c}" aria-pressed="${c === filter}">${c}</button>`).join('');
 }
 
@@ -77,7 +77,7 @@ $('#signup').onsubmit = (e) => {
   e.preventDefault();
   $('#signup-msg').textContent = 'Sign-ups are not connected yet. Your email was not saved.';
 };
-$('#hero-art').innerHTML = art(PRODUCTS[0]);
+document.querySelectorAll('[data-art]').forEach((el) => (el.innerHTML = art(product(+el.dataset.art))));
 renderGrid();
 renderBag();
 addEventListener('pageshow', () => { bag = load(); renderBag(); });
