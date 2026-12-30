@@ -15,11 +15,11 @@ const PRODUCTS = [
   { id: 24, name: 'Charcoal Straight Trousers', cat: 'Men', price: 3200, img: 'photos/dark-trousers.jpg' },
   { id: 25, name: 'White Logo Cap', cat: 'Accessories', price: 1200, img: 'photos/white-logo-cap.jpg' },
   { id: 26, name: 'Red Logo Cap', cat: 'Accessories', price: 1200, img: 'photos/red-logo-cap.jpg' },
-  { id: 27, name: 'Navy Running Sneakers', cat: 'Shoes', price: 6500, img: 'photos/navy-runners.jpg' },
-  { id: 28, name: 'White Court Sneakers', cat: 'Shoes', price: 5800, img: 'photos/white-court-sneakers.jpg' },
-  { id: 29, name: 'Grey & Orange Trainers', cat: 'Shoes', price: 7200, img: 'photos/colour-trainers.jpg' },
-  { id: 30, name: 'White Knit Sneakers', cat: 'Shoes', price: 4800, img: 'photos/white-knit-sneakers.jpg' },
-  { id: 31, name: 'White Classic Sneakers', cat: 'Shoes', price: 5500, img: 'photos/white-classic-sneakers.jpg' },
+  { id: 27, name: 'Navy Running Sneakers', cat: 'Footwear', price: 6500, img: 'photos/navy-runners.jpg' },
+  { id: 28, name: 'White Court Sneakers', cat: 'Footwear', price: 5800, img: 'photos/white-court-sneakers.jpg' },
+  { id: 29, name: 'Grey & Orange Trainers', cat: 'Footwear', price: 7200, img: 'photos/colour-trainers.jpg' },
+  { id: 30, name: 'White Knit Sneakers', cat: 'Footwear', price: 4800, img: 'photos/white-knit-sneakers.jpg' },
+  { id: 31, name: 'White Classic Sneakers', cat: 'Footwear', price: 5500, img: 'photos/white-classic-sneakers.jpg' },
   { id: 32, name: 'Grey Joggers', cat: 'Men', price: 2800, img: 'photos/grey-joggers.jpg' },
   { id: 33, name: 'Black Sweat Shorts', cat: 'Men', price: 2200, img: 'photos/black-sweat-shorts.jpg' },
   { id: 34, name: 'Grey Logo Hoodie', cat: 'Men', price: 3600, img: 'photos/grey-logo-hoodie.jpg' },
@@ -36,7 +36,7 @@ const PRODUCTS = [
   { id: 45, name: 'Kids Pleated Skirt', cat: 'Kids', price: 1200, img: 'photos/kids-skirt.svg' },
 ];
 
-const SIZES = { Women: ['XS', 'S', 'M', 'L', 'XL'], Men: ['S', 'M', 'L', 'XL', 'XXL'], Kids: ['2-3Y', '4-5Y', '6-7Y', '8-9Y', '10-11Y'], Shoes: ['39', '40', '41', '42', '43', '44', '45'], Accessories: ['One size'] };
+const SIZES = { Women: ['XS', 'S', 'M', 'L', 'XL'], Men: ['S', 'M', 'L', 'XL', 'XXL'], Kids: ['2-3Y', '4-5Y', '6-7Y', '8-9Y', '10-11Y'], Footwear: ['39', '40', '41', '42', '43', '44', '45'], Accessories: ['One size'] };
 const $ = (s) => document.querySelector(s);
 const money = (n) => `KSh ${n.toLocaleString('en-KE')}`;
 const art = (p) => `<img src="${p.img}" alt="${p.name}" loading="lazy">`;

@@ -86,7 +86,7 @@ $('#signup').onsubmit = (e) => {
 };
 document.querySelectorAll('[data-art]').forEach((el) => (el.innerHTML = art(product(+el.dataset.art))));
 $('#rail').innerHTML = NEW_IN.map((id) => card(product(id))).join('');
-['Shoes', 'Kids'].forEach((c) => ($(`#rail-${c}`).innerHTML = PRODUCTS.filter((p) => p.cat === c).map(card).join('')));
+['Footwear', 'Kids'].forEach((c) => ($(`#rail-${c}`).innerHTML = PRODUCTS.filter((p) => p.cat === c).map(card).join('')));
 renderGrid();
 renderBag();
 addEventListener('pageshow', () => { bag = load(); renderBag(); });
