@@ -85,8 +85,8 @@ $('#signup').onsubmit = (e) => {
   $('#signup-msg').textContent = 'Sign-ups are not connected yet. Your email was not saved.';
 };
 document.querySelectorAll('[data-art]').forEach((el) => (el.innerHTML = art(product(+el.dataset.art))));
-$('#rail').innerHTML = NEW_IN.map((id) => card(product(id))).join('');
-['Footwear', 'Kids'].forEach((c) => ($(`#rail-${c}`).innerHTML = PRODUCTS.filter((p) => p.cat === c).map(card).join('')));
+if ($('#rail')) $('#rail').innerHTML = NEW_IN.map((id) => card(product(id))).join('');
+['Footwear', 'Kids'].forEach((c) => $(`#rail-${c}`) && ($(`#rail-${c}`).innerHTML = PRODUCTS.filter((p) => p.cat === c).map(card).join('')));
 renderGrid();
 renderBag();
 addEventListener('pageshow', () => { bag = load(); renderBag(); });

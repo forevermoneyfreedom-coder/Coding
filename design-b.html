@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FJ Clothing — Everyday clothing</title>
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Manrope:wght@400;500;700;800&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="design-b.css">
+</head>
+<body class="b">
+<header>
+  <a class="logo" href="#top"><img src="logo.png" alt="FJ Clothing"></a>
+  <nav><a href="#shop" data-go="Women">Women</a><a href="#shop" data-go="Men">Men</a><a href="#shop" data-go="Kids">Kids</a><a href="#shop" data-go="Footwear">Footwear</a><a href="#shop" data-go="Accessories">Accessories</a><a href="#about">About</a></nav>
+  <button id="open-bag" class="link">Cart (<span id="count">0</span>)</button>
+</header>
+<main id="top">
+  <section class="lead">
+    <div class="lead-photo" data-art="15"></div>
+    <div class="lead-copy">
+      <p class="eyebrow">The new season</p>
+      <h1>Wear your <em>confidence.</em></h1>
+      <p>Soft layers and clean cuts for him, her and the kids.</p>
+      <a class="btn" href="#shop">View the collection</a>
+    </div>
+    <div class="lead-photo" data-art="13"></div>
+  </section>
+  <nav class="index-row" aria-label="Categories">
+    <a href="#shop" data-go="Women"><span data-art="21"></span>Women</a>
+    <a href="#shop" data-go="Men"><span data-art="23"></span>Men</a>
+    <a href="#shop" data-go="Kids"><span data-art="41"></span>Kids</a>
+    <a href="#shop" data-go="Footwear"><span data-art="27"></span>Footwear</a>
+    <a href="#shop" data-go="Accessories"><span data-art="26"></span>Accessories</a>
+  </nav>
+  <section id="shop">
+    <div class="shop-head">
+      <h2>The collection</h2>
+      <div class="filters" id="filters"></div>
+      <label>Sort <select id="sort"><option value="">Featured</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option></select></label>
+    </div>
+    <ul class="grid" id="grid"></ul>
+  </section>
+  <section id="about" class="about">
+    <p class="eyebrow">Our story</p>
+    <h2>FJ Clothing</h2>
+    <p>Replace this with your brand's story: who you are, what you make and why.</p>
+  </section>
+  <section class="perks">
+    <div><h3>Delivery</h3><p>KSh 300, free on orders from KSh 10,000.</p></div>
+    <div><h3>Payment</h3><p>M-Pesa, card or cash on delivery.</p></div>
+    <div><h3>WhatsApp orders</h3><p>Check out and send your order in a message.</p></div>
+  </section>
+</main>
+<footer>
+  <form id="signup">
+    <label for="email">Get news of new arrivals</label>
+    <div><input id="email" type="email" required placeholder="you@example.com"><button class="btn">Sign up</button></div>
+    <p id="signup-msg" role="status"></p>
+  </form>
+  <div class="foot-brand"><img src="logo-white.png" alt="FJ Clothing"><p>© FJ Clothing</p></div>
+</footer>
+
+<dialog id="product"></dialog>
+<dialog id="bag" class="drawer">
+  <div class="row"><h2>Your cart</h2><button class="link" data-close>Close</button></div>
+  <ul id="bag-items"></ul>
+  <p class="row total"><span>Subtotal</span><strong id="subtotal"></strong></p>
+  <a class="btn" id="checkout" href="checkout.html?b">Checkout</a>
+</dialog>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
