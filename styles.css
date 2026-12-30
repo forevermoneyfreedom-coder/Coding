@@ -1,4 +1,4 @@
-:root{--bg:#fff;--ink:#111;--muted:#666;--line:#e8e2d5;--accent:#8a5a00;--gold:#f2a900}
+:root{--bg:#fff;--ink:#000;--muted:#666;--line:#e8e2d5;--accent:#b55800;--gold:#f8b800}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif}
@@ -14,7 +14,7 @@ button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
 .link{background:none;border:0}
 .btn{display:inline-block;background:var(--ink);color:var(--bg);border:0;padding:.85rem 1.6rem;margin-top:1.2rem}
-.btn:hover{background:var(--gold);color:#111}
+.btn:hover{background:var(--gold);color:#000}
 .btn:disabled{opacity:.4;cursor:default;background:var(--ink)}
 .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;color:var(--accent)}
 section#shop,.about{padding:4rem 5vw;scroll-margin-top:6rem}
@@ -51,7 +51,7 @@ dialog::backdrop{background:#0007}
 .checkout label{display:block;margin-bottom:.8rem}
 .checkout input:not([type=radio]),.checkout textarea{display:block;width:100%;font:inherit;color:inherit;background:#fff;border:1px solid var(--line);padding:.65rem}
 fieldset{border:1px solid var(--line);padding:1rem;margin-top:1rem}
-#summary{background:#faf5e9;padding:1.5rem}
+#summary{background:#fff9ea;padding:1.5rem}
 #lines li{padding:.6rem 0;border-bottom:1px solid var(--line)}
 #summary .row{margin-top:.5rem}
 #empty,#done{grid-column:1/-1;text-align:center}
@@ -61,8 +61,8 @@ fieldset{border:1px solid var(--line);padding:1rem;margin-top:1rem}
 h1{font-size:clamp(2rem,3.6vw,3.2rem)}
 .hero{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;padding:12px}
 .panel{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:600px;border-radius:14px;padding:16px;overflow:hidden}
-.panel.dark{background:#111}
-.panel.sand{background:#e9ddc4}
+.panel.dark{background:#000}
+.panel.sand{background:#fceeb8}
 .panel .pose{flex:1;position:relative}
 .pose svg{position:absolute;inset:0;width:100%;height:100%}
 .panel .pose svg{padding:10px}
@@ -73,10 +73,10 @@ h1{font-size:clamp(2rem,3.6vw,3.2rem)}
 .info{display:flex;justify-content:space-between;align-items:center;gap:.6rem;background:#fff;border-radius:8px;padding:.7rem .8rem}
 .card .info b{margin:0}
 .info small{display:block}
-.pill{background:#111;color:#fff;border-radius:6px;padding:.35rem .8rem;font-size:.85rem}
-.card:hover .pill{background:var(--gold);color:#111}
+.pill{background:#000;color:#fff;border-radius:6px;padding:.35rem .8rem;font-size:.85rem}
+.card:hover .pill{background:var(--gold);color:#000}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 12px}
-.tiles a{display:flex;flex-direction:column;background:#111;color:#fff;border-radius:14px;height:380px;padding:1.5rem}
+.tiles a{display:flex;flex-direction:column;background:#000;color:#fff;border-radius:14px;height:380px;padding:1.5rem}
 .tiles a:nth-child(2){background:#2a2620}
 .tiles .pose{flex:1;position:relative;display:block}
 .tiles b{font-weight:400;font-size:2rem;margin-top:1rem}
@@ -96,17 +96,17 @@ header{border-bottom:1px solid var(--line);background:#ffffffd9;backdrop-filter:
 .logo img{height:64px}
 nav a{font-weight:500;background:linear-gradient(var(--gold),var(--gold)) left bottom/0 2px no-repeat;transition:background-size .25s}
 nav a:hover{color:inherit;background-size:100% 2px}
-#open-bag{background:#111;color:#fff;border-radius:99px;padding:.5rem 1.2rem;font-weight:700}
-#open-bag:hover{background:var(--gold);color:#111}
+#open-bag{background:#000;color:#fff;border-radius:99px;padding:.5rem 1.2rem;font-weight:700}
+#open-bag:hover{background:var(--gold);color:#000}
 .btn{border-radius:99px;font-weight:700;transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}
 .panel{min-height:min(78vh,720px);border-radius:28px}
-.panel.dark{background:radial-gradient(circle at 50% 28%,#3a2f14,#0b0b0b 62%)}
-.panel.sand{background:radial-gradient(circle at 50% 28%,#fbf4e2,#e4d3ae)}
+.panel.dark{background:radial-gradient(circle at 50% 28%,#3d2600,#000 62%)}
+.panel.sand{background:radial-gradient(circle at 50% 28%,#fff9e6,#fbe39a)}
 .panel .pose svg,.tiles svg{filter:drop-shadow(0 18px 18px #0005);transition:transform .5s}
 .panel:hover .pose svg,.tiles a:hover svg{transform:translateY(-8px) scale(1.03)}
 .card-over{background:#ffffffe6;backdrop-filter:blur(12px);border-radius:20px}
-.strip{display:flex;overflow:hidden;white-space:nowrap;background:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;padding:.8rem 0;margin-top:4px}
+.strip{display:flex;overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,#f8c000,#f09800,#f8c000);color:#000;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem;padding:.8rem 0;margin-top:4px}
 .strip div{flex:none;padding-right:.4em;animation:slide 28s linear infinite}
 @keyframes slide{to{transform:translateX(-100%)}}
 .shop-head h2{font-size:clamp(2rem,4vw,3rem)}
